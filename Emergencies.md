@@ -1,11 +1,14 @@
-Please act at your own risk
-
 
 
 ## What if ..??
 
-nothing
 
+Please act at your own risk
+
+
+## And if ..??
+
+nothing
 
 ## What if ..? once again?
 
