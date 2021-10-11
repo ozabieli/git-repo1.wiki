@@ -5,7 +5,7 @@ If you run into any trouble reading or using this, this is not our problem
 
 If you have any questions, you just keep them to yourself
 
-Be sure to [call your advocate](https://google.com/) before proceeding
+Be sure to [call your advocate](https://google.com/) before using this
 
 
 
