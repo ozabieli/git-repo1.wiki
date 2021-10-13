@@ -1,5 +1,6 @@
 
+## User story template
 
-Another template based on the Five Ws specifies:[16]
+_Based on the Five Ws_
 
-As <who> <when> <where>, I want <what> because <why>
+As _who when where_, I want _what_ because _why_
